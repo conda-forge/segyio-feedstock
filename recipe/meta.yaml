@@ -1,5 +1,5 @@
 {% set name = "segyio" %}
-{% set version = "1.9.15" %}
+{% set version = "1.9.16" %}
 
 package:
   name: {{ name|lower }}
@@ -7,11 +7,11 @@ package:
 
 source:
   url: https://github.com/equinor/{{ name }}/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: da04bed9bc666c9e569e7f86f23c946850c4926b505ddf96f340449a49596a5d
+  sha256: c4a06ae8ba26e9319716714a3f61d70288ff06235aa7975aa7e344eac4c8df74
 
 build:
-  number: 1
-  skip: True  # [py<311]
+  number: 0
+  skip: true  # [py<311]
 
 requirements:
   build:
